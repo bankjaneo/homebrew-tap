@@ -1,7 +1,7 @@
 cask "caprine" do
-  version "2.63.7"
-  sha256 arm:   "7a8b5eca69297b5dc9f73db9fbc84d532b03826074fd4066b647ecc10aa59193",
-         intel: "b372ea6ffa6923c8694edcf7fd114f1b53d116fd8e116639925e3db8f35e2572"
+  version "2.63.8"
+  sha256 arm:   "cf1713cfd2f3a3036d4dce6cfc2fd25b4c2ac6f8fa9abb4525621506587f813d",
+         intel: "2666ef49957a222c71322d2445a83e2f2a0e79366156258ddbaea3eb18ac953e"
 
   on_arm do
     url "https://github.com/bankjaneo/caprine/releases/download/v#{version}/Caprine-#{version}-arm64.dmg"
